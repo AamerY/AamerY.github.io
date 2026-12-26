@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aamer Yahya — Full-Stack Developer</title>
+<style>
+  :root{--bg:#0f172a;--card:#1e293b;--text:#e2e8f0;--muted:#94a3b8;--accent:#38bdf8}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+  .wrap{max-width:860px;margin:0 auto;padding:48px 20px 64px}
+  header{text-align:center;margin-bottom:40px}
+  h1{font-size:2.6rem;letter-spacing:-.02em}
+  .role{color:var(--accent);font-size:1.25rem;margin-top:6px}
+  .tagline{color:var(--muted);max-width:620px;margin:14px auto 0}
+  .links{margin-top:20px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .links a{color:var(--text);text-decoration:none;border:1px solid #334155;padding:8px 18px;border-radius:999px;font-size:.95rem}
+  .links a:hover{border-color:var(--accent);color:var(--accent)}
+  section{margin-top:40px}
+  h2{font-size:1.3rem;border-bottom:2px solid #334155;padding-bottom:8px;margin-bottom:18px}
+  .skills{display:flex;flex-wrap:wrap;gap:10px}
+  .skill{background:var(--card);border:1px solid #334155;border-radius:999px;padding:6px 16px;font-size:.95rem}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+  .project{background:var(--card);border:1px solid #334155;border-radius:14px;padding:20px}
+  .project h3{font-size:1.05rem;margin-bottom:8px}
+  .project p{color:var(--muted);font-size:.95rem}
+  .project .tech{margin-top:12px;color:var(--accent);font-size:.85rem}
+  .placeholder{border:1px dashed #475569;border-radius:14px;padding:20px;color:var(--muted)}
+  footer{text-align:center;color:var(--muted);margin-top:56px;font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Aamer Yahya</h1>
+    <div class="role">Full Stack Developer at AT&T Israel</div>
+    <p class="tagline">Building scalable web applications with React, Angular, NestJS, TypeScript, Node.js, PostgreSQL, MongoDB and Azure — and SDLC AI agents with Copilot that automate code review and open pull requests. Embedded and networking background. I work in Hebrew, Arabic and English.</p>
+    <div class="links">
+      <a href="https://github.com/AamerY">GitHub</a>
+      <a href="https://www.linkedin.com/in/aamer-yahya-62070815/">LinkedIn</a>
+    </div>
+  </header>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills">
+      <span class="skill">TypeScript</span><span class="skill">JavaScript</span>
+      <span class="skill">Angular</span><span class="skill">React</span>
+      <span class="skill">Node.js</span><span class="skill">Express</span>
+      <span class="skill">NestJS</span><span class="skill">MongoDB</span>
+      <span class="skill">REST APIs</span><span class="skill">Docker</span>
+      <span class="skill">Git &amp; GitHub</span><span class="skill">CI/CD</span>
+      <span class="skill">AI agents / Copilot</span><span class="skill">Python</span><span class="skill">C/C++</span><span class="skill">PostgreSQL</span><span class="skill">GraphQL</span><span class="skill">Azure</span><span class="skill">Linux</span><span class="skill">Embedded</span><span class="skill">Networking</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="grid">
+      <div class="project">
+        <h3>Book Store — Full Stack with Docker</h3>
+        <p>Full-stack book store containerized end to end: Angular frontend, NestJS backend and MongoDB, orchestrated with Docker Compose.</p>
+        <div class="tech">Angular · NestJS · MongoDB · Docker Compose</div>
+      </div>
+      <div class="project">
+        <h3>REST API — Node.js &amp; TypeScript</h3>
+        <p>REST API with layered architecture (controller → service → repository), Swagger documentation and structured logging.</p>
+        <div class="tech">Node.js · Express · TypeScript · MongoDB · Swagger</div>
+      </div>
+      <div class="project">
+        <h3>Task Manager — MEAN Stack</h3>
+        <p>Task manager application with an Angular frontend and a Node.js REST API.</p>
+        <div class="tech">MongoDB · Express · Angular · Node.js</div>
+      </div>
+      <div class="project">
+        <h3>Todo App — MERN + TypeScript</h3>
+        <p>Full-stack todo app with TypeScript on both sides: React client, Express server, full CRUD.</p>
+        <div class="tech">React · TypeScript · Express · MongoDB</div>
+      </div>
+      <div class="project">
+        <h3>Angular Book Store</h3>
+        <p>Book store frontend with Angular and Bootstrap, backed by a JSON server, with unit tests.</p>
+        <div class="tech">Angular · Bootstrap · Karma/Jasmine</div>
+      </div>
+      <div class="project">
+        <h3>Book Store Backend API</h3>
+        <p>CRUD backend API with request validation, packaged and run with Docker.</p>
+        <div class="tech">TypeScript · Express · Docker</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <div class="project" style="margin-bottom:14px"><h3>Full Stack Developer — AT&T Israel</h3><p>2020 – Present · Scalable web applications with React, Angular, NestJS, TypeScript, Node.js, PostgreSQL, MongoDB and Azure. Building SDLC AI agents with Copilot for the development team.</p></div>
+    <div class="project" style="margin-bottom:14px"><h3>E-commerce Store Manager — European cycling retailer</h3><p>2016 – 2020 · Managed eBay and Amazon stores: listings, pricing, inventory, orders, shipping and international customer support.</p></div>
+    <div class="project" style="margin-bottom:14px"><h3>System Product Engineer — Mellanox Technologies</h3><p>2013 – 2016 · Production test automation for network modules and high-speed switch systems.</p></div>
+    <div class="project" style="margin-bottom:14px"><h3>Sort Engineer — TowerJazz</h3><p>2011 – 2013 · Migdal Haemek, Israel.</p></div>
+    <div class="project"><h3>Embedded Software Engineer — Galil Software</h3><p>2008 – 2011 · Ethernet switch development: PHY bring-up and hardware-software APIs, in C/C++ and Python on Linux.</p></div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="project"><h3>B.Sc. Electronics — Tel Aviv University</h3><p>2003 – 2007</p></div>
+  </section>
+
+  <footer>Built with HTML &amp; CSS · Hosted on GitHub Pages</footer>
+</div>
+</body>
+</html>
